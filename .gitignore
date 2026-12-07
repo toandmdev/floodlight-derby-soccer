@@ -1,0 +1,5 @@
+out/
+makefun-keypair.json
+*keypair*.json
+transcripts*.tar.gz
+node_modules/
